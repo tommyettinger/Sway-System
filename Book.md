@@ -42,12 +42,20 @@ You have 10 points to allocate to stats, which can each be between 1 and 4. Typi
 - `3, 3, 2, 2` for someone with two equally-good stats and two normal ones, or
 - `3, 3, 3, 1` for someone with three equally-good stats but one glaring weakness.
 
+If you don't know what to pick, `4, 3, 2, 1` is a good starting point.
+
 The higher a stat is, the better you are at relevant uses of that stat with a skill. Each point in a stat also has specific other advantages in combat:
 
-- Toughness reduces Light damage you take, which comes from attacks that are fast and can't easily be dodged. Every point of Toughness reduces Light damage taken by 2.
-- Agility reduces Heavy damage you take, which comes from powerful attacks that armor won't stop. Every point of Agility reduces Heavy damage taken by 2.
-- Persona increases the effectiveness of all of your Talk actions in combat, which support allies or hinder foes. Having a higher Persona makes every Talk action either affect more targets or have more effect on Offense or Defense tracks.
-- Expertise gives you a chance at more Technique Points every round, which are used to improve your attacks in special ways. Having a higher Expertise gives you Technique Points on more dice results, up to a maximum of 4 points in a turn.
+- Toughness reduces the damage you suffer from successful attacks against you and from general hazards and accidents. Every point of Toughness reduces the damage taken from any source by 2. This can reduce damage to 0, but not less than that.
+- Agility allows you to perform Tricks in combat, one per round per point of Agility. There are two kinds of Trick that anyone can perform, covered in the Combat section, and your Items may permit others. Importantly, you can perform the Dodge Trick even when it isn't your turn, as long as you can still perform a Trick. Unused Tricks don't carry over to later turns.
+- Persona increases the effectiveness of all your Talk actions in combat, which support allies or hinder foes. Having a higher Persona makes every Talk action either affect more targets or have more effect on Offense or Defense tracks. There are four kinds of Talk action, covered in the Combat section.
+- Expertise gives you a chance at more Technique Points every round, which are used to improve your attacks in special ways. Having a higher Expertise gives you Technique Points on more dice results, up to a maximum of 4 points in a turn. Unused Technique Points do carry over to later turns, and saving points is often the most reliable way to use your most powerful Techniques.
+
+## Combat (WIP)
+
+Tricks: Dodge, Blitz, and special Item Tricks.
+
+Talk actions: Inspire, Caution, Menace, Taunt.
 
 ## Skills
 
