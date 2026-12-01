@@ -1,0 +1,8 @@
+Weapon Trait,Effects,Cost,Common On
+Blunt,Hitting also reduces target's TP by 1.,12,"Hammers, clubs, maces, staves"
+Pinning,Hitting also reduces target's Maneuvers by 1.,8,"Spears, picks, bows, crossbows"
+Deft,"When you use Blitz, you gain an extra +1 to hit.",6,"Whips, daggers, nets, flails"
+Lengthy,"When you use Obstruct, target loses 1 Offense.",12,"Polearms, spears, whips"
+Swift,"If you have used Move before in this round, you gain an extra +1 to hit.",6,"Spears, scimitars, daggers"
+Aggressive,"When you have a Defense penalty, you gain an extra +2 to hit.",8,"Hammers, axes, broadswords"
+Cruel,"When you have an Offense bonus, you gain an extra +2 to hit.",8,"Whips, daggers, maces"
